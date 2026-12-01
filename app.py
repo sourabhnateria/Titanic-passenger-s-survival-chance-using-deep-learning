@@ -11,7 +11,7 @@ sex=st.selectbox("Select the gender of the passenger", ["male", "female"])
 sibsp=st.slider("Enter the number of siblings/spouses aboard", 0, 8)
 parch=st.slider("Enter the number of parents/children aboard", 0, 6)
 fare=st.slider("Enter the fare paid for the ticket", 0.0, 500.0)
-embarked=st.selectbox("Enter the Passenger's station from where they started the journey", ["Cherbourg", "Queenstown", "Southampton"])
+embarked=st.selectbox("Enter the Passenger's station from where they started the journey", ["Chebourg", "Queenstown", "Southampton"])
 
 data=pd.DataFrame({'Pclass':[pclass], 'Sex':[sex], 'SibSp':[sibsp], 'Parch':[parch], 'Fare':[fare], 'Embarked':[embarked]})
 
